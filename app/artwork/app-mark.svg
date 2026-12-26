@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Messy Handwriting Reader mark</title>
+  <desc id="desc">An ivory note card with three navy handwritten lines and an amber reading spark.</desc>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#19364a"/>
+  <path d="M124 92h202l70 70v244c0 18-14 32-32 32H124c-18 0-32-14-32-32V124c0-18 14-32 32-32Z" fill="#fff8e9"/>
+  <path d="M326 92v56c0 8 6 14 14 14h56" fill="#f0dfc1"/>
+  <path d="M144 218c20-17 31 16 49 0 16-14 26 11 43 2 15-8 22-4 35 6" fill="none" stroke="#19364a" stroke-width="15" stroke-linecap="round"/>
+  <path d="M144 273c14 9 25-8 38-1 16 8 26-10 42-1 17 10 29-8 48-2" fill="none" stroke="#19364a" stroke-width="15" stroke-linecap="round"/>
+  <path d="M144 329c18-12 27 9 42 1 15-8 26 8 42 0 16-7 29-2 42 5" fill="none" stroke="#19364a" stroke-width="15" stroke-linecap="round"/>
+  <path d="M375 203l10 23 23 10-23 10-10 23-10-23-23-10 23-10 10-23Z" fill="#d67842"/>
+  <circle cx="368" cy="292" r="8" fill="#d67842"/>
+</svg>
