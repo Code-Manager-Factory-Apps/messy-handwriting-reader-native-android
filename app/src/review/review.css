@@ -1,0 +1,26 @@
+.transcript-review { color: #24251f; font: 1rem/1.5 system-ui, sans-serif; }
+.review-toolbar { display:flex; align-items:center; gap:.75rem; flex-wrap:wrap; padding:.75rem 1rem; border-bottom:1px solid #deded5; }
+.review-counts { margin:0 auto 0 0; font-weight:650; }
+.review-action,.confirm-word,.insert-word { border:1px solid #77796d; border-radius:.6rem; padding:.55rem .8rem; background:#fff; color:inherit; font:inherit; cursor:pointer; }
+.review-action:focus-visible,.confirm-word:focus-visible,.insert-word:focus-visible,.word-editor:focus-visible { outline:3px solid #176a56; outline-offset:2px; }
+.review-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; padding:1rem; }
+.review-source { position:sticky; top:0; z-index:1; align-self:start; background:#f7f6f0; border-radius:1rem; padding:.75rem; }
+.source-image-frame { overflow:auto; max-height:35vh; }
+.review-source-image { display:block; width:100%; max-height:35vh; object-fit:contain; border-radius:.5rem; transform-origin:top left; }
+.word-crop { margin:.7rem 0 0; padding:.5rem; background:#fff; border:2px solid #bd6b25; border-radius:.65rem; }
+.word-crop figcaption { font-size:.8rem; font-weight:700; margin-bottom:.3rem; }
+.word-crop canvas { display:block; max-width:100%; max-height:10rem; image-rendering:auto; }
+.crop-hint { margin:.25rem; color:#5f6158; }
+.review-page { margin:0 0 1.5rem; }
+.review-page-title { font-size:1.05rem; }
+.review-line { display:flex; align-items:baseline; flex-wrap:wrap; gap:.15rem; margin:.45rem 0; }
+.review-word { display:inline-flex; align-items:baseline; flex-wrap:wrap; }
+.word-editor { min-width:2ch; max-width:18ch; padding:.12rem .18rem; border:1px solid transparent; border-radius:.3rem; background:transparent; color:inherit; font:inherit; }
+.is-uncertain .word-editor { border-color:#ae6a20; border-bottom-width:2px; background:#fff0d6; }
+.is-corrected .word-editor { background:#e4f2e9; }
+.uncertainty-cue { align-self:center; margin-right:.15rem; padding:.05rem .3rem; border-radius:.25rem; background:#75410d; color:#fff; font-size:.68rem; }
+.confirm-word { align-self:center; padding:.15rem .4rem; font-size:.75rem; }
+.word-separator { white-space:pre; }
+.insert-word { margin-left:.4rem; border-style:dashed; font-size:.8rem; }
+@media (min-width: 760px) { .review-layout { grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); align-items:start; gap:1.5rem; } .source-image-frame { max-height:75vh; } .review-source-image { max-height:75vh; } .review-source { top:.5rem; } }
+@media (max-width: 759px) { .review-layout { padding:.65rem; } .review-source { position:static; } }
