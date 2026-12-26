@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Messy Handwriting Reader",
+  "short_name": "Handwriting Reader",
+  "description": "Read and review handwritten pages on your device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#f6f1e8",
+  "icons": [
+    {
+      "src": "/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
