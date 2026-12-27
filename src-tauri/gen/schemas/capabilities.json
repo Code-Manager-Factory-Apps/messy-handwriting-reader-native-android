@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Main application window with private storage commands only.","local":true,"windows":["main"],"permissions":["core:default","allow-storage-list","allow-storage-get","allow-storage-upsert","allow-storage-remove","allow-storage-export-bundle","allow-storage-import-bundle","allow-storage-put-blob","allow-storage-get-blob"]}}
