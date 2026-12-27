@@ -1,0 +1,39 @@
+[[permission]]
+identifier = "allow-storage-list"
+description = "Allow listing private transcription records."
+commands.allow = ["storage_list"]
+
+[[permission]]
+identifier = "allow-storage-get"
+description = "Allow reading a private transcription record."
+commands.allow = ["storage_get"]
+
+[[permission]]
+identifier = "allow-storage-upsert"
+description = "Allow saving a private transcription record."
+commands.allow = ["storage_upsert"]
+
+[[permission]]
+identifier = "allow-storage-remove"
+description = "Allow deleting a private transcription record."
+commands.allow = ["storage_remove"]
+
+[[permission]]
+identifier = "allow-storage-export-bundle"
+description = "Allow exporting a private backup bundle."
+commands.allow = ["storage_export_bundle"]
+
+[[permission]]
+identifier = "allow-storage-import-bundle"
+description = "Allow importing a private backup bundle."
+commands.allow = ["storage_import_bundle"]
+
+[[permission]]
+identifier = "allow-storage-put-blob"
+description = "Allow storing a private image blob."
+commands.allow = ["storage_put_blob"]
+
+[[permission]]
+identifier = "allow-storage-get-blob"
+description = "Allow reading a private image blob."
+commands.allow = ["storage_get_blob"]
