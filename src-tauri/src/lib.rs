@@ -55,6 +55,7 @@ fn storage_get_blob(id: String, store: State<'_, storage::PrivateStorage>) -> Re
 #[serde(rename_all = "camelCase")]
 struct BlobReply { bytes: Vec<u8>, mime_type: String }
 
+#[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
         .setup(|app| {
